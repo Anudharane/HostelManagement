@@ -1,0 +1,94 @@
+{
+    "students": [
+        {
+            "student_id": "It230079",
+            "name": "Anuja",
+            "email": "anu2005@gmail.com",
+            "phone": "9322383559",
+            "room_number": 1,
+            "check_in_date": "2026-02-08",
+            "fees_paid": 9000.0,
+            "payment_history": [
+                {
+                    "amount": 5000.0,
+                    "date": "2026-02-08 14:20:28",
+                    "description": "Monthly Fee"
+                },
+                {
+                    "amount": 4000.0,
+                    "date": "2026-02-08 14:25:00",
+                    "description": "Monthly Fee"
+                }
+            ]
+        },
+        {
+            "student_id": "T-23-0089",
+            "name": "Siddhi Juvatkar",
+            "email": "siddhi@gnail.com",
+            "phone": "9876543210",
+            "room_number": 1,
+            "check_in_date": "2026-02-08",
+            "fees_paid": 5000.0,
+            "payment_history": [
+                {
+                    "amount": 1000.0,
+                    "date": "2026-02-08 14:05:21",
+                    "description": "Monthly Fee Payment"
+                },
+                {
+                    "amount": 4000.0,
+                    "date": "2026-02-08 14:10:00",
+                    "description": "Monthly Fee Payment"
+                }
+            ]
+        },
+        {
+            "student_id": "T-23-0039",
+            "name": "Sakshi Loke",
+            "email": "sakshi@gmail.com",
+            "phone": "1234567890",
+            "room_number": 1,
+            "check_in_date": "2026-02-08",
+            "fees_paid": 5000.0,
+            "payment_history": [
+                {
+                    "amount": 5000.0,
+                    "date": "2026-02-08 15:50:18",
+                    "description": "Monthly Fee"
+                }
+            ]
+        },
+        {
+            "student_id": "T-22-0099",
+            "name": "Sam",
+            "email": "sam@gmail.com",
+            "phone": "3456789021",
+            "room_number": 2,
+            "check_in_date": "2026-02-08",
+            "fees_paid": 0.0,
+            "payment_history": []
+        }
+    ],
+    "rooms": [
+        {
+            "room_number": 1,
+            "capacity": 3,
+            "room_type": "Double",
+            "rent": 4000.0,
+            "occupants": [
+                "It230079",
+                "T-23-0089",
+                "T-23-0039"
+            ]
+        },
+        {
+            "room_number": 2,
+            "capacity": 2,
+            "room_type": "Single",
+            "rent": 3500.0,
+            "occupants": [
+                "T-22-0099"
+            ]
+        }
+    ]
+}
